@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3a45971f1ed4ceeee1feb45f",
+  "owner": "mumdvvmp",
+  "repo": "page-719a8d9f2b166b6b4ed42d5e",
+  "title": "MoFast",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "719a8d9f2b166b6b4ed42d5e",
+      "a": "MoFast",
+      "b": "稳定全球clash加速器",
+      "entity": "MoFast",
+      "brand": "MoFast",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5680d6b55bf3d74de7f6c87daebc27a47905bc6ceb2b48e0a5d51eea1bc5a1b7",
+      "content": {
+        "primary_entity": "MoFast",
+        "keyword1": "MoFast",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端并导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "开始配置 MoFast",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 至 1000GB 月流量与 3 至 20 台设备同时在线，适合个人流媒体、游戏加速及多设备团队使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型切入选择。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量，适合轻度浏览与单人多设备切换。",
+          "AI_FEATURE_TEXT_2": "旗舰版 ¥35/月含 300GB 流量与 5 台设备，IPLC 专线适合游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版 ¥85/月含 1000GB 流量与 20 台设备，支持企业定制路由。",
+          "AI_FEATURE_TITLE_1": "流量匹配",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路与支持",
+          "AI_GUIDE_INTRO": "从选套餐到完成配置，按步骤操作即可。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "MoFast 提供多档订阅套餐，覆盖基础浏览、流媒体解锁与 IPLC 专线游戏优化，可根据设备数量与月度流量需求选择合适档位。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐，15 元起",
+          "AI_HIGHLIGHT_2": "最高 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版与团队版中选定订阅。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与线路类型，核对终端适配要求。",
+          "AI_STEP_TEXT_3": "参照所选客户端的订阅导入文档，添加订阅地址并启动连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "MoFast 多档订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合日常浏览与轻度观看；若经常看高清视频或玩游戏，旗舰版每月 300GB、5 台设备更从容；团队多人共用可选团队版每月 1000GB、20 台设备。可按设备数量与月流量估算。",
+          "AI_FAQ_ANSWER_2": "旗舰版包含 IPLC 专线节点，针对游戏加速做了线路优化；基础版为普通线路节点池。若对延迟敏感，优先考虑旗舰版；只是日常网页与标清视频，基础版通常够用。",
+          "AI_FAQ_ANSWER_3": "移动端可选择轻量订阅客户端，电脑端选择支持规则分流的主程序，路由器可刷固件后导入订阅。各客户端导入方式不同，参照对应文档配置。",
+          "AI_FAQ_ANSWER_4": "年付比月付更划算：基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。若长期使用，年付能降低月均成本；短期试用可先选月付。",
+          "AI_FAQ_ANSWER_5": "切换设备时在新设备安装支持的客户端，导入订阅即可。同一账号的在线设备数受套餐限制，基础版 3 台，旗舰版 5 台，团队版 20 台，超出后需下线其他设备。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线有什么不同？",
+          "AI_FAQ_QUESTION_3": "MoFast 支持哪些客户端？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "更换设备后如何继续使用？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jhdq200.cn",
+    "host": "jhdq200.cn"
+  },
+  "file_hashes": {
+    "index.html": "0ae69045c8f80f4be1b9d8413ea3c5cdf464a8e0415e598ccc0f299c3ea10fa2",
+    "sitemap.xml": "ab9c714568999ee385bd2cc22eb19ce6a00cb613dee82ec70fce44488c425d52",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6e12283a72d0fa6cc5efb6e7026f0526c8a88db1e7d939e4701677979aa19f63",
+    "robots.txt": "b938f149a69470bc3e3333fef98e854c266a4d0015a935f2ae08bf05220d4f58",
+    "e3b883e400a6465970e40c70a43c3d56.txt": "af3e15ee54df7bcc54e590c35a596d9b374106bd9a88427cc16a93e77f1885b6"
+  },
+  "revision": "54542e6a5ad3f02617431a170e940019e24cddb7cc107ac70d35c47a86df1976"
+}
